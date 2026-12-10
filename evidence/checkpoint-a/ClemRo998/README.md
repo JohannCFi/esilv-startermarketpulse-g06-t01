@@ -20,7 +20,7 @@
 
 | File | Status |
 |---|---|
-| `01_terminal_python_ClemRo998.png` | present |
-| `02_git_status_log_ClemRo998.png` | present |
-| `03_branch_merge_ClemRo998_part1.png` | present |
-| `03_branch_merge_ClemRo998_part2.png` | present |
+| `01_terminal_python.png` | present |
+| `02_git_status_log.png` | present |
+| `03_branch_merge.png` | present |
+| `03_branch_merge_part2.png` | Supplementary capture |
