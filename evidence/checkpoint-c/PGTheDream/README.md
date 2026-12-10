@@ -31,4 +31,4 @@ My main difficulty was adapting my dashboard after PR #19 changed main.py: I had
 
 ## Clean run note
 
-04_reproducible_run.png was captured from a fresh git clone of the team repository in a temporary directory of my Codespace, with a new virtual environment, python -m pip install -r requirements.txt, python src/main.py (first 12 lines shown) and python src/dashboard.py (started for a few seconds). Clone state: main at the merge of PR #21 (9e28b32).
+04_reproducible_run.png was captured from a fresh git clone of the team repository in a temporary directory of my Codespace, with a new virtual environment, python -m pip install -r requirements.txt, python src/main.py (first 12 lines shown) and python src/dashboard.py (started for a few seconds). Tested commit: 396742d (final main, merge of PR #23), fresh clone, new venv, run on 2026-12-10.
